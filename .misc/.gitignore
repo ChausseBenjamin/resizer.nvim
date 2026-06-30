@@ -1,0 +1,4 @@
+demo.webm
+chromium/
+nvim/*
+!nvim/init.lua
